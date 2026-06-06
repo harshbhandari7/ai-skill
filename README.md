@@ -1,1 +1,1 @@
-# ai-skilll
+# ai-skill
